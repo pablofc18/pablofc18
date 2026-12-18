@@ -11,6 +11,7 @@ Cloud & DevOps Engineer. I build cloud infrastructure, CI/CD pipelines and AI ag
 - **[homelab-gitops](https://github.com/pablofc18/homelab-gitops)** - Kubernetes homelab managed with GitOps: ArgoCD, Helm, Traefik, Prometheus/Grafana and CI checks with GitHub Actions.
 - **[osdoctor](https://github.com/pablofc18/osdoctor)** - A read-only CLI written in Rust (initially in C23, see [tag](https://github.com/pablofc18/osdoctor/releases/tag/c-final)) that performs health checks on Arch Linux / Hyprland desktops, with a focus on Omarchy OS. Outputs JSON for scripting and automation.
 - **[TFG-PabloFC](https://github.com/pablofc18/TFG-PabloFC)** - Bachelor's thesis (supplementary material): migrating an app's authentication from Okta to Microsoft Entra ID, with a dual-run phase and Jenkins pipelines.
+- **[lanqoryx](https://github.com/pablofc18/lanqoryx)** - A Rust daemon for Linux that watches your home network and tells you whether a failure is the cable or router, your ISP or DNS. It also tracks the devices on your network and the ports they open, and runs lag-under-load and per-room WiFi tests.
 
 ### Tech
 
@@ -26,6 +27,7 @@ Cloud & DevOps Engineer. I build cloud infrastructure, CI/CD pipelines and AI ag
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
 ### GitHub
 
