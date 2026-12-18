@@ -1,6 +1,6 @@
-<img alt="Hi I'm Pablo Franco - Cloud & DevOps Engineer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=2F81F7&vCenter=true&width=500&lines=Hi+I'm+Pablo+Franco;Cloud+Infrastructure+%26+AI" />
+<img alt="Hi I'm Pablo Franco - Cloud & AI Engineer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=2F81F7&vCenter=true&width=500&lines=Hi+I'm+Pablo+Franco;Cloud+Infrastructure+%26+AI" />
 
-Cloud & DevOps Engineer. I build cloud infrastructure, CI/CD pipelines and AI agents on AWS.
+Cloud & AI Engineer. I build cloud infrastructure and AI agents.
 
 - BSc Computer Engineering @ UPC (FIB).
 - AWS Certified Solutions Architect - Associate.
